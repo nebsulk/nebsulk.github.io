@@ -10,7 +10,7 @@
         <header>
             <p class="eyebrow">D&D 2024</p>
             <h1>Chromatic Orb</h1>
-            <p class="subtitle">Made because I was having time issues with chromatic orb</p>
+            <p class="subtitle">Roll your spell attack, damage, and possible orb leaps.</p>
         </header>
 
         <section class="panel settings">
@@ -30,18 +30,6 @@
             </div>
 
             <div class="setting">
-                <label for="damageType">Damage Type</label>
-                <select id="damageType">
-                    <option>Acid</option>
-                    <option>Cold</option>
-                    <option>Fire</option>
-                    <option>Lightning</option>
-                    <option>Poison</option>
-                    <option>Thunder</option>
-                </select>
-            </div>
-
-            <div class="setting">
                 <label for="attackBonus">Spell Attack Bonus</label>
                 <input id="attackBonus" type="number" value="7">
             </div>
@@ -57,23 +45,33 @@
 			<span>Elven Accuracy <small>(3 dice with Advantage)</small></span>
 			</label>
 
-			<label class="toggle">
-			<input type="checkbox" id="wildMagic">
-			<span class="slider"></span>
-			<span>Wild Magic</span>
-			</label>
+            <label class="toggle">
+                <input type="checkbox" id="wildMagic">
+                <span class="slider"></span>
+                <span>Wild Magic</span>
+            </label>
+
+            <label class="toggle">
+                <input type="checkbox" id="empoweredSpell">
+                <span class="slider"></span>
+                <span>Empowered Spell</span>
+            </label>
+
+            <div class="setting">
+                <label for="charismaModifier">Charisma Modifier</label>
+                <input id="charismaModifier" type="number" min="0" value="3">
+            </div>
         </section>
 
         <section class="panel">
             <div class="enemy-heading">
                 <div>
                     <h2>Enemies</h2>
-                    <p>Add the enemies that the orb can jump between+ AC if you want(set to 1 otherwise)</p>
+                    <p>Add the enemies that the orb can jump between.</p>
                 </div>
-                <button id="addEnemy" class="secondary">+ Add Enemy </button>
+                <button id="addEnemy" class="secondary">+ Add Enemy</button>
             </div>
             <div id="enemyList"></div>
-            <p class="hint">The first enemy is always the initial target. The orb can hit each creature only once.</p>
         </section>
 
         <button id="rollButton" class="roll-button">Roll Chromatic Orb</button>
@@ -97,12 +95,10 @@
             <div id="rollResults"></div>
         </section>
 
-        <footer>
-            <p>2024 rules: Chromatic Orb starts at 3d8 and gains 1d8 per slot level above 1.</p>
-        </footer>
+        
     </main>
 
-   
+
 	<aside class="wild-magic-sidebar">
     <h2>Wild Magic</h2>
 
@@ -113,6 +109,6 @@
 
     <div id="wildMagicResults"></div>
 	</aside>
- <script src="main.js"></script>
+    <script src="main.js"></script>
 </body>
 </html>
