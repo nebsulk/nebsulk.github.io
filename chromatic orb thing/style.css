@@ -284,6 +284,12 @@ footer {
     }
 }
 
+/* Empowered Spell dice */
+.empowered-dice { display: flex; flex-wrap: wrap; gap: 8px; margin: 10px 0; }
+.die { min-width: 42px; padding: 10px; border: 1px solid #777; border-radius: 8px; background: #252a35; color: white; cursor: pointer; }
+.die.selected { outline: 2px solid #e0ad45; background: #59451c; }
+.die:disabled { opacity: 0.65; cursor: default; }
+.reroll-button:disabled { opacity: 0.5; cursor: not-allowed; }
 
 /*--wild magic sidebar */
 
@@ -358,3 +364,13 @@ footer {
         margin: 30px 0;
     }
 }
+
+/* Keep the floating sidebar from covering the main column */
+@media (min-width: 1101px) {
+    .container {
+        width: min(900px, calc(100% - 580px));
+    }
+}
+
+
+.wild-magic-effect { white-space: pre-line; }
